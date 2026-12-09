@@ -1,13 +1,24 @@
-import {
-  colourHex,
-  colourLabel,
-  money,
-  recipientLabel,
-  typeLabel
-} from '../data.js'
+import { colourHex, colourLabel, money } from '../data.js'
+
+// Static placeholder rating - the concept does not have review data behind it.
+const RATING = 4.7
+const RATING_COUNT = 128
+
+function Stars({ rating }) {
+  return (
+    <span className="card__stars" aria-hidden="true">
+      <span className="card__stars-base">★★★★★</span>
+      <span
+        className="card__stars-fill"
+        style={{ width: `${(rating / 5) * 100}%` }}
+      >
+        ★★★★★
+      </span>
+    </span>
+  )
+}
 
 function ProductCard({ product, onSelect }) {
-  const who = product.recipients.map(recipientLabel).join(' \u00b7 ')
   return (
     <article className="card">
       <button
@@ -20,7 +31,14 @@ function ProductCard({ product, onSelect }) {
           <h2 className="card__name">{product.name}</h2>
           <span className="card__price">{money(product.price)}</span>
           <span className="card__meta">
-            {who} &middot; {typeLabel(product.type)}
+            <span
+              className="card__rating"
+              aria-label={`Rated ${RATING} out of 5 from ${RATING_COUNT} reviews`}
+            >
+              <Stars rating={RATING} />
+              <span className="card__rating-value">{RATING.toFixed(1)}</span>
+              <span className="card__rating-count">({RATING_COUNT})</span>
+            </span>
           </span>
         </span>
       </button>

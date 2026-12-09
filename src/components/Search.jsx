@@ -231,7 +231,7 @@ export default function Search({ query, onSearch, onSelectProduct }) {
             }
             autoComplete="off"
             spellCheck="false"
-            placeholder={'Try "jersey", "beenie" or "gifts for her"'}
+            placeholder={'Try "jersey", "beenie" or "gifts"'}
             value={text}
             onChange={onChange}
             onFocus={() => setOpen(true)}

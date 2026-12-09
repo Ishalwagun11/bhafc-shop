@@ -386,12 +386,12 @@ export default function ProductPage({ product, section, onBack, onSelectProduct 
                 {colourLabel(c)}
               </li>
             ))}
-            <li className="pdp__type">
+            {/* <li className="pdp__type">
               For{' '}
               {product.recipients
                 .map((r) => recipientLabel(r).toLowerCase())
                 .join(' & ')}
-            </li>
+            </li> */}
           </ul>
         </div>
       </div>

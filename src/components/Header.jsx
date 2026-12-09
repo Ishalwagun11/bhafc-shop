@@ -16,7 +16,7 @@ export default function Header({ query, onSearch, onSelectProduct }) {
             />
           </a>
           <span className="brand__text">
-            Christmas Essentials <span className="tag">concept</span>
+            Brighton & Hove Albion Football Club 
           </span>
         </div>
         <Search

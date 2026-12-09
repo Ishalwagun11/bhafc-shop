@@ -370,7 +370,7 @@ export const SIZE_GUIDE_PRINT_NOTE =
 export const SIZE_GUIDES = {
   'nike-adults': {
     id: 'nike-adults',
-    title: 'Adults — Nike',
+    title: 'Adults - Nike',
     note: 'Tops / Jackets / Shorts / Pants',
     columns: ['Size', 'Chest (in)', 'Chest (cm)', 'Waist (in)', 'Waist (cm)', 'Hips (in)', 'Hips (cm)'],
     rows: [
@@ -385,7 +385,7 @@ export const SIZE_GUIDES = {
   },
   'nike-womens': {
     id: 'nike-womens',
-    title: "Women's — Nike",
+    title: "Women's - Nike",
     note: 'Tops / Jackets / Shorts / Pants',
     columns: ['Size', 'Bust (in)', 'Bust (cm)', 'Waist (in)', 'Waist (cm)', 'Hips (in)', 'Hips (cm)'],
     rows: [
@@ -399,7 +399,7 @@ export const SIZE_GUIDES = {
   },
   'nike-youth': {
     id: 'nike-youth',
-    title: 'Youth — Nike',
+    title: 'Youth - Nike',
     note: 'Age, height and body measurements by size',
     columns: [
       'Size',
@@ -423,7 +423,7 @@ export const SIZE_GUIDES = {
   },
   'nike-little-kids': {
     id: 'nike-little-kids',
-    title: 'Little Kids — Nike',
+    title: 'Little Kids - Nike',
     note: 'Sized by age',
     columns: ['Age', 'Height (in)', 'Height (cm)', 'Chest (in)', 'Chest (cm)', 'Waist (in)', 'Waist (cm)', 'Hips (in)', 'Hips (cm)'],
     rows: [
@@ -436,7 +436,7 @@ export const SIZE_GUIDES = {
   },
   'nike-infants': {
     id: 'nike-infants',
-    title: 'Infants — Nike',
+    title: 'Infants - Nike',
     note: 'Sized by age',
     columns: ['Age', 'Height (in)', 'Height (cm)', 'Chest (in)', 'Chest (cm)', 'Waist (in)', 'Waist (cm)', 'Hips (in)', 'Hips (cm)'],
     rows: [
@@ -450,7 +450,7 @@ export const SIZE_GUIDES = {
   },
   'fashion-tees': {
     id: 'fashion-tees',
-    title: 'Adult Fashion — T-shirts & Polos',
+    title: 'Adult Fashion - T-shirts & Polos',
     note: 'Chest measurement only',
     columns: ['Size', 'Chest (in)', 'Chest (cm)'],
     rows: [
@@ -464,7 +464,7 @@ export const SIZE_GUIDES = {
   },
   'fashion-hoodies': {
     id: 'fashion-hoodies',
-    title: 'Adult Fashion — Hoodies & Sweatshirts',
+    title: 'Adult Fashion - Hoodies & Sweatshirts',
     note: 'Chest measurement only',
     columns: ['Size', 'Chest (in)', 'Chest (cm)'],
     rows: [
@@ -505,8 +505,8 @@ export const SIZE_GUIDES = {
   }
 }
 
-// Order used by the guide switcher inside the size-guide panel: kit tables
-// first because that is where the club currently hides them, then fashion.
+// Every chart shown in the size-guide panel, printed-guide style: the panel
+// lists them all, moving the one matching the product to the top.
 export const SIZE_GUIDE_LIST = [
   'nike-adults',
   'nike-womens',

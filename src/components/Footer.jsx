@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer className="foot wrap">
-      <p>
+      {/* <p>
         One always-visible question — <em>who is it for?</em> — narrows the grid live
         without changing the club&rsquo;s Christmas categories. Size, colour and price
         refine it further, and the URL holds the whole choice:{' '}
@@ -10,7 +10,7 @@ export default function Footer() {
       <p className="disclaimer">
         Illustrative product data &middot; independent interview concept &middot; not
         affiliated with Brighton &amp; Hove Albion FC.
-      </p>
+      </p> */}
     </footer>
   )
 }
